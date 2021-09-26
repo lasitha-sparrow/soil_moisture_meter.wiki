@@ -1,5 +1,5 @@
 Welcome to the soil_moisture_meter wiki!
-### Soil Moisture Sensor With Arduino
+# Soil Moisture Sensor With Arduino
 
 The soil moisture sensor has two legs which are used to measures the volumetric content of water.
 
